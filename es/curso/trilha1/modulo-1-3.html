@@ -2,13 +2,14 @@
 
 <html class="dark" lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>M1.3 Machine ê¢â¬â CêÂ³mo construir y operar | AIS-OS</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15',
+      primary: '#6C67BD',
       dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
     } } } }
   </script>
@@ -41,14 +42,14 @@
     /* Light mode - remove gradientes */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
     /* Light mode - cores especiais */
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
     html:not(.dark) .border-primary\/30 { border-color: rgba(161, 98, 7, 0.20); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     /* Light mode - nav */
     html:not(.dark) nav { background-color: rgba(255,255,255,0.9) !important; border-color: #e5e7eb; }
     html:not(.dark) nav a { color: #374151; }
@@ -61,8 +62,9 @@
     /* SVG light mode */
     html:not(.dark) svg[role="img"] { filter: saturate(.82) brightness(.96); }
   </style>
-<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="min-h-screen bg-dark-900 text-neutral-100"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-ais-os/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ais-os/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-ais-os/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="min-h-screen bg-dark-900 text-neutral-100"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <!-- NAV B1 ê¢â¬â Trilha 1 ativa (emerald) -->
 <nav class="sticky top-0 z-40 bg-dark-900/80 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -173,11 +175,11 @@
 <line stroke="#34d399" stroke-dasharray="4 2" stroke-width="1.5" x1="270" x2="308" y1="100" y2="100"></line>
 <polygon fill="#34d399" points="308,95 318,100 308,105"></polygon>
 <!-- BLOCO IA ê¢â¬â ciano destaque -->
-<rect fill="#0e1b26" filter="url(#m13-glow-cy)" height="84" rx="10" stroke="#38bdf8" stroke-width="2.5" width="120" x="320" y="58"></rect>
-<text fill="#38bdf8" font-size="12" font-weight="700" text-anchor="middle" x="380" y="86">Bloque de IA</text>
+<rect fill="#0e1b26" filter="url(#m13-glow-cy)" height="84" rx="10" stroke="#697B93" stroke-width="2.5" width="120" x="320" y="58"></rect>
+<text fill="#697B93" font-size="12" font-weight="700" text-anchor="middle" x="380" y="86">Bloque de IA</text>
 <text fill="#9ad6ff" font-size="9" text-anchor="middle" x="380" y="103">1 tarea especializada</text>
 <text fill="#bfe6ff" font-size="8" text-anchor="middle" x="380" y="118">copy / razonamiento / clas.</text>
-<text fill="#38bdf8" font-size="8" font-weight="600" text-anchor="middle" x="380" y="132">ê¢Åâ valida antes de avanzar</text>
+<text fill="#697B93" font-size="8" font-weight="600" text-anchor="middle" x="380" y="132">ê¢Åâ valida antes de avanzar</text>
 <!-- seta 3 -->
 <line stroke="#34d399" stroke-dasharray="4 2" stroke-width="1.5" x1="440" x2="478" y1="100" y2="100"></line>
 <polygon fill="#34d399" points="478,95 488,100 478,105"></polygon>
@@ -195,7 +197,7 @@
 <text fill="#9ad6c0" font-size="8" text-anchor="middle" x="675" y="112">PUT</text>
 <!-- labels de validaêÂ§êÂ£o embaixo -->
 <text fill="#6ee7b7" font-size="8" text-anchor="middle" x="215" y="155">ê¢â â ejecuta ê¢â â confirma</text>
-<text fill="#38bdf8" font-size="8" text-anchor="middle" x="380" y="158">ê¢â â valida el output real</text>
+<text fill="#697B93" font-size="8" text-anchor="middle" x="380" y="158">ê¢â â valida el output real</text>
 <text fill="#6ee7b7" font-size="8" text-anchor="middle" x="545" y="155">ê¢â â encadena</text>
 <!-- têÂ­tulo -->
 <text fill="#34d399" font-size="13" font-weight="700" text-anchor="middle" x="360" y="20">LêÂ­nea de ensamblaje ê¢â¬â Pipeline Lego</text>
